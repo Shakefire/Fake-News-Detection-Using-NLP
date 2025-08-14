@@ -1,0 +1,14 @@
+{
+    "john": {
+        "full_name": "John Doe",
+        "password": "hashed_value_here"
+    },
+    "shakefire": {
+        "full_name": "mmuhammad kabir ",
+        "password": "143c1268b64514364e3b3b556a67416b91a9bce1bc67f33856558c9f8fbea4f0"
+    },
+    "me": {
+        "full_name": "wfq'hpg",
+        "password": "15e2b0d3c33891ebb0f1ef609ec419420c20e320ce94c65fbc8c3312448eb225"
+    }
+}
